@@ -1,0 +1,4 @@
+import { Routes,Route } from "react-router-dom";
+import { MoviesDetail,MoviesList,Search,PageNotfound } from "../pages";
+
+export const AllRoutes = ()

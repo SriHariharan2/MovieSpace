@@ -1,0 +1,31 @@
+const options = {
+  method: 'GET',
+  headers: {
+    accept: 'application/json',
+    Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiMWU2Mjk0MTAxZmZlODdhMzc4Yjk3YTEyOTQyYjI3NiIsIm5iZiI6MTc1NzgyMjY4Ny4zMywic3ViIjoiNjhjNjNlZGZkOTcyMDM5NWZhZjIxYTY4Iiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.4SKVDZ8fHrthruIZi_FbWCIzYdIFO2SL1eTZzc6GGuY'
+  }
+};
+
+
+Now Playing
+
+https://api.themoviedb.org/3/movie/now_playing?language=en-US&page=1'
+
+
+Popular
+
+https://api.themoviedb.org/3/movie/popular?language=en-US&page=1
+
+
+Upcoming
+https://api.themoviedb.org/3/movie/upcoming?language=en-US&page=1
+
+
+TopRated
+https://api.themoviedb.org/3/movie/top_rated?language=en-US&page=1
+
+Details
+https://api.themoviedb.org/3/movie/movie_id?language=en-US
+
+Search
+https://api.themoviedb.org/3/search/movie?include_adult=false&language=en-US&page=1'

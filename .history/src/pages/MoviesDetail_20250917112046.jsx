@@ -1,0 +1,11 @@
+const MoviesDetail = () => {
+  return (
+    <main>
+      <section className="max-w-7xl  max-auto py-7" >
+        <div></div>
+      </section>
+    </main>
+  )
+}
+
+export default MoviesDetail
